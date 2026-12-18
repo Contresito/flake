@@ -6,6 +6,7 @@
 {
 
   services.lact.enable = true;
+
   # home-manager.users.arepita.xdg.configFile."openxr/1/active_runtime.json".source =
   #   "${pkgs.wivrn}/share/openxr/1/openxr_wivrn.json";
 
@@ -23,9 +24,10 @@
   # ];
 
   programs.steam = {
-    # extraCompatPackages = with pkgs; [
-    #   proton-cachyos-x86_64-v3
-    # ];
+    extraCompatPackages = with pkgs; [
+      # proton-cachyos-x86_64-v3
+      proton-ge-bin
+    ];
     package = pkgs.steam.override {
       extraProfile = ''
         # Fixes timezones on VRChat/Resonite
