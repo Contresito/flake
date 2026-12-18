@@ -3,8 +3,12 @@
   # Nvidia drivers
   hardware.graphics.enable = true;
   services.xserver.videoDrivers = [ "nvidia" ];
-  hardware.nvidia.open = true;
-  hardware.nvidia.modesetting.enable = true;
+  hardware.nvidia = {
+    open = true;
+    modesetting.enable = true;
+  };
+
+  powerManagement.cpuFreqGovernor = "performance";
 
   # Don't use integrated graphics
   boot.kernelParams = [ "module_blacklist=amdgpu" ];
