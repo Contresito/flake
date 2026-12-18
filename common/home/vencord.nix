@@ -19,7 +19,7 @@
             transformCompoundSentence = true;
           };
           favoriteEmojiFirst.enable = true;
-          expressionCloner.enable = true;
+          expressionManager.enable = true;
           greetStickerPicker.enable = true;
           fixYoutubeEmbeds.enable = true;
           reverseImageSearch.enable = true;
