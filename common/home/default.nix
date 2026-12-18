@@ -26,6 +26,7 @@ in
 
     users.arepita = {
       home.stateVersion = "25.11";
+      xdg.userDirs.setSessionVariables = false;
 
       programs = {
         home-manager.enable = true;

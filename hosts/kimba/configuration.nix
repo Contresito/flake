@@ -1,4 +1,8 @@
-{ pkgs, minecraft, ... }:
+{
+  pkgs,
+  minecraft,
+  ...
+}:
 {
 
   networking.hostName = "kimba";
@@ -25,6 +29,16 @@
     };
   };
 
+  home-manager.users.arepita.xdg.userDirs = {
+    enable = true;
+    desktop = "Desktop";
+    documents = "void/Documents";
+    download = "void/Downloads";
+    music = "void/Media/Music";
+    pictures = "void/Media/Pictures";
+    videos = "void/Media/Videos";
+  };
+
   environment.systemPackages =
     with pkgs;
     let
@@ -33,7 +47,7 @@
         text = ''
           sudo nixos-rebuild switch --flake ~/void/Documents/Code/Nix/system
           echo "Press Enter to exit..."
-          read -r 
+          read -r
         '';
       };
       rebuild-desktop-item = pkgs.makeDesktopItem {
