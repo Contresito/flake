@@ -39,6 +39,7 @@
     godot
     slack
     nixd
+    unar
   ];
 
   programs.direnv = {
